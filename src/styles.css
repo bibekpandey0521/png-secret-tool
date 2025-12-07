@@ -1,0 +1,106 @@
+body {
+  background: #0b0f14;
+  margin: 0;
+  font-family: "JetBrains Mono", monospace;
+  color: #ccfaff;
+}
+
+.container {
+  width: 70%;
+  margin: auto;
+  padding: 40px;
+}
+
+.title {
+  text-align: center;
+  font-size: 32px;
+  color: #00f7ff;
+  text-shadow: 0 0 10px #00f7ff;
+}
+
+.drop-zone {
+  border: 2px dashed #0ff;
+  padding: 40px;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #66f6ff;
+  border-radius: 8px;
+  cursor: pointer;
+  position: relative;
+}
+
+.drop-zone input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.preview {
+  width: 250px;
+  display: block;
+  margin: 20px auto;
+  border: 1px solid #0ff;
+  border-radius: 10px;
+}
+
+.chunk-list {
+  margin-top: 20px;
+  padding: 20px;
+  background: #0d131a;
+  border-left: 4px solid #0ff;
+  border-radius: 4px;
+}
+
+.encoder-box {
+  margin-top: 40px;
+  padding: 25px;
+  background: #0c141d;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #00131a;
+}
+
+input, textarea {
+  width: 100%;
+  background: #081018;
+  border: 1px solid #0ff3;
+  color: #ccfaff;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #00eaff;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  color: #001117;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #55f3ff;
+}
+
+button.outline {
+  background: transparent;
+  border: 1px solid #00eaff;
+  color: #00eaff;
+}
+
+button.outline:hover {
+  background: #00242d;
+}
+
+.decode-output {
+  margin-top: 20px;
+  padding: 20px;
+  background: #071018;
+  border-left: 4px solid #00eaff;
+}
